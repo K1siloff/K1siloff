@@ -5,13 +5,13 @@
 <h3 align="center">Je crée des bots, des applications et des jeux, de l'idée à la mise en ligne.</h3>
 
 <p align="center">
-  <a href="https://k1siloff.github.io"><img src="https://img.shields.io/badge/Voir_mon_portfolio-b196ff?style=for-the-badge&logo=githubpages&logoColor=000000" alt="Voir mon portfolio" /></a>
+  <a href="https://k1siloff.github.io"><img src="https://img.shields.io/badge/Voir_mon_portfolio-b196ff?style=for-the-badge" alt="Voir mon portfolio" /></a>
   <a href="https://discord.gg/rBDD2upXmq"><img src="https://img.shields.io/badge/Me_contacter_sur_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Me contacter sur Discord" /></a>
   <a href="mailto:kisiloff@gmail.com"><img src="https://img.shields.io/badge/kisiloff@gmail.com-18181b?style=for-the-badge&logo=gmail&logoColor=white" alt="Mail : kisiloff@gmail.com" /></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fk1siloff.github.io%2Fstats.json&query=%24.membres&label=personnes%20impact%C3%A9es%20par%20mes%20projets&style=flat-square&labelColor=18181b&color=b196ff" alt="Personnes impactées par mes projets" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FK1siloff%2FK1siloff.github.io%2Fmain%2Fstats.json&query=%24.membres&label=personnes%20impact%C3%A9es%20par%20mes%20projets&style=flat-square&labelColor=18181b&color=b196ff" alt="Personnes impactées par mes projets" />
 </p>
 
 ## Mes projets
