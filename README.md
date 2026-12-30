@@ -1,104 +1,66 @@
-<!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,100:2575fc&height=200&section=header&text=Salut%2C%20moi%20c'est%20K1siloff%20👋&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="header" />
+  <a href="https://k1siloff.github.io"><img src="assets/kisiloff.gif" width="840" alt="Kisiloff, écrit en particules" /></a>
 </p>
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2575FC&center=true&vCenter=true&width=600&lines=Développeur+passionné+💻;J'apprends+chaque+jour+🌱;Toujours+partant+pour+un+projet+🚀" alt="Typing SVG" />
-  </a>
-</p>
+<h3 align="center">Je crée des bots, des applications et des jeux, de l'idée à la mise en ligne.</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=K1siloff&color=blueviolet&style=flat-square&label=Vues+du+profil" alt="Profile views" />
-  <a href="https://github.com/K1siloff?tab=followers"><img src="https://img.shields.io/github/followers/K1siloff?label=Followers&style=flat-square&color=2575fc" alt="Followers" /></a>
-</p>
-
----
-
-## 🧑‍💻 À propos de moi
-
-```js
-const K1siloff = {
-  localisation: "🇫🇷 France",
-  interets:     ["...", "...", "..."],      // 👀 ce qui me passionne
-  apprentissage: ["...", "..."],             // 🌱 ce que j'apprends en ce moment
-  collaboration: "...",                      // 💞️ sur quoi j'aimerais collaborer
-  pronoms:      "...",                       // 😄
-  funFact:      "...",                       // ⚡
-};
-```
-
-- 👀 Je m'intéresse à **...**
-- 🌱 J'apprends actuellement **...**
-- 💞️ Je cherche à collaborer sur **...**
-- 📫 Pour me contacter : **...**
-- 😄 Pronoms : **...**
-- ⚡ Fun fact : **...**
-
----
-
-## 🛠️ Langages & outils
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,java,c,cpp&perline=8" alt="Langages" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,tailwind,git,github,vscode,linux,docker&perline=8" alt="Outils" />
-</p>
-
-<!-- Personnalise la liste : https://skillicons.dev (ajoute/retire des noms après ?i=) -->
-
----
-
-## 📊 Statistiques GitHub
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=K1siloff&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=K1siloff&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top langages" />
+  <a href="https://k1siloff.github.io"><img src="https://img.shields.io/badge/Voir_mon_portfolio-b196ff?style=for-the-badge&logo=githubpages&logoColor=000000" alt="Voir mon portfolio" /></a>
+  <a href="https://discord.gg/rBDD2upXmq"><img src="https://img.shields.io/badge/Me_contacter_sur_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Me contacter sur Discord" /></a>
+  <a href="mailto:kisiloff@gmail.com"><img src="https://img.shields.io/badge/kisiloff@gmail.com-18181b?style=for-the-badge&logo=gmail&logoColor=white" alt="Mail : kisiloff@gmail.com" /></a>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=K1siloff&theme=tokyonight&hide_border=true" alt="Streak" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fk1siloff.github.io%2Fstats.json&query=%24.membres&label=personnes%20impact%C3%A9es%20par%20mes%20projets&style=flat-square&labelColor=18181b&color=b196ff" alt="Personnes impactées par mes projets" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=K1siloff&theme=tokyo-night&hide_border=true&area=true" alt="Graphique d'activité" />
-</p>
+## Mes projets
 
----
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://edithbot.fr"><img src="assets/edith.webp" alt="Edith" /></a>
+      <h3><a href="https://edithbot.fr">Edith</a></h3>
+      Bot Discord tout-en-un, gratuit et en français : modération, anti-raid, tickets, niveaux et alertes de live. Utilisé par AP_R0se.<br /><br />
+      <code>Rust</code> <code>TypeScript</code> <code>PostgreSQL</code>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/sbox.webp" alt="Extrait du FPS s&amp;box" />
+      <h3>FPS s&amp;box</h3>
+      FPS multijoueur : 18 modes, 19 cartes, 125 armes, kill cam, carrière et classement. Projet de fan avec les armes et les cartes de Call of Duty, en développement et pas encore public.<br /><br />
+      <code>C#</code> <code>Python</code> <code>s&amp;box</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/K1siloff/optimizer-releases/releases/latest"><img src="assets/optimizer.webp" alt="Optimizer" /></a>
+      <h3><a href="https://github.com/K1siloff/optimizer-releases/releases/latest">Optimizer</a></h3>
+      Optimiseur et lanceur d'applications pour Windows 10 et 11. Ni compte, ni publicité, ni télémétrie. En développement, déjà téléchargeable.<br /><br />
+      <code>Rust</code> <code>TypeScript</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/K1siloff/SvelteFX"><img src="assets/sveltefx.webp" alt="SvelteFX" /></a>
+      <h3><a href="https://github.com/K1siloff/SvelteFX">SvelteFX</a></h3>
+      Fork de Svelte 5 pensé pour les interfaces FiveM : communication typée avec Lua, outils de développement et exemples complets.<br /><br />
+      <code>Svelte</code> <code>TypeScript</code> <code>Lua</code>
+    </td>
+  </tr>
+</table>
 
-## 🚀 Projets à la une
+## Langages et outils
 
-| Projet | Description | Stack |
-|:------:|-------------|:-----:|
-| [**Projet 1**](https://github.com/K1siloff/projet-1) | Courte description du projet | `JS` `Node` |
-| [**Projet 2**](https://github.com/K1siloff/projet-2) | Courte description du projet | `Python` |
-| [**Projet 3**](https://github.com/K1siloff/projet-3) | Courte description du projet | `React` |
+**Les plus utilisés**
 
----
+<img src="https://skillicons.dev/icons?i=rust,ts,lua,svelte,cs,py" alt="Rust, TypeScript, Lua, Svelte, C#, Python" />
 
-## 🏆 Trophées
+**Aussi**
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=K1siloff&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" alt="Trophées" />
-</p>
+<img src="https://skillicons.dev/icons?i=js,kotlin,java,c,cpp,html,css" alt="JavaScript, Kotlin, Java, C, C++, HTML, CSS" />
 
----
+**Outils**
 
-## 📫 Me contacter
+<img src="https://skillicons.dev/icons?i=react,nodejs,tailwind,postgres,docker,linux" alt="React, Node.js, Tailwind, PostgreSQL, Docker, Linux" />
 
-<p align="center">
-  <a href="mailto:ton.email@exemple.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/ton-profil"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://discord.com/users/ton-id"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://x.com/ton-pseudo"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-</p>
+## Activité
 
-<!-- ===================== FOOTER ===================== -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2575fc,100:6a11cb&height=120&section=footer" alt="footer" />
-</p>
-
-<!---
-K1siloff/K1siloff is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
---->
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=K1siloff&bg_color=0d1117&color=a3a3aa&line=b196ff&point=ffffff&area=true&area_color=b196ff&hide_border=true&custom_title=Contributions%20des%2031%20derniers%20jours" alt="Graphique de mes contributions" />
