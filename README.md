@@ -33,16 +33,14 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/K1siloff/optimizer-releases/releases/latest"><img src="assets/optimizer.webp" alt="Optimizer" /></a>
-      <h3><a href="https://github.com/K1siloff/optimizer-releases/releases/latest">Optimizer</a></h3>
-      Optimiseur et lanceur d'applications pour Windows 10 et 11. Ni compte, ni publicité, ni télémétrie. En développement, déjà téléchargeable.<br /><br />
-      <code>Rust</code> <code>TypeScript</code>
-    </td>
-    <td width="50%" valign="top">
       <a href="https://github.com/K1siloff/SvelteFX"><img src="assets/sveltefx.webp" alt="SvelteFX" /></a>
       <h3><a href="https://github.com/K1siloff/SvelteFX">SvelteFX</a></h3>
       Fork de Svelte 5 pensé pour les interfaces FiveM : communication typée avec Lua, outils de développement et exemples complets.<br /><br />
       <code>Svelte</code> <code>TypeScript</code> <code>Lua</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Optimizer : bientôt</h3>
+      Une application pour Windows, encore en développement.
     </td>
   </tr>
 </table>
