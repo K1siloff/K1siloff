@@ -31,16 +31,24 @@
       <code>C#</code> <code>Python</code> <code>s&amp;box</code>
     </td>
   </tr>
+</table>
+
+<table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <a href="https://github.com/K1siloff/SvelteFX"><img src="assets/sveltefx.webp" alt="SvelteFX" /></a>
       <h3><a href="https://github.com/K1siloff/SvelteFX">SvelteFX</a></h3>
-      Fork de Svelte 5 pensé pour les interfaces FiveM : communication typée avec Lua, outils de développement et exemples complets.<br /><br />
-      <code>Svelte</code> <code>TypeScript</code> <code>Lua</code>
+      Fork de Svelte 5 pour les interfaces FiveM.
     </td>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
+      <img src="assets/rush.webp" alt="Mascotte de Rush" />
+      <h3>Rush : bientôt</h3>
+      Un logiciel et un site pour les streamers.
+    </td>
+    <td width="33%" valign="top">
+      <img src="assets/optimizer-bientot.webp" alt="Icône d'Optimizer" />
       <h3>Optimizer : bientôt</h3>
-      Une application pour Windows, encore en développement.
+      Une application pour Windows.
     </td>
   </tr>
 </table>
