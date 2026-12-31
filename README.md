@@ -51,6 +51,18 @@
       Une application pour Windows.
     </td>
   </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <img src="assets/silent.webp" alt="Bannière de Silent Roleplay" />
+      <h3>Silent : bientôt</h3>
+      Serveur roleplay FiveM sur mon propre moteur Lua.
+    </td>
+    <td width="33%" valign="top">
+      <img src="assets/onfit.webp" alt="Icône d'OnFit" />
+      <h3>OnFit : bientôt</h3>
+      Une application de sport et de nutrition.
+    </td>
+  </tr>
 </table>
 
 ## Langages et outils
